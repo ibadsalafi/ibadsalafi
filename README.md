@@ -1,18 +1,18 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="profile-banner.png" width="100%" alt="Mohd Ibad - Developer Profile Banner"/>
+\<img src="profile-banner.png" width="100%" alt="Developer Banner"/>
 
-<br/>
+\<br/>
 
-<a href="https://github.com/ibadsalafi">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mohd+Ibad+%F0%9F%91%8B;Full-Stack+Developer;AI+%26+ML+Enthusiast;Building+Ideas+Into+Reality" alt="Typing SVG"/>
-</a>
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=25\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Mohd+Ibad+%F0%9F%91%8B;Full-Stack+Developer;AI+%26+ML+Enthusiast;Building+Ideas+Into+Reality" alt="Typing SVG"/>
+\</a>
 
 ### Computer Science Undergraduate | Full-Stack Developer | AI Enthusiast
 
-<img src="https://komarev.com/ghpvc/?username=ibadsalafi&label=PROFILE%20VIEWS&color=00E5FF&style=for-the-badge" alt="Profile views"/>
+\<img src="[https://komarev.com/ghpvc/?username=ibadsalafi&label=PROFILE%20VIEWS&color=00E5FF&style=for-the-badge](https://komarev.com/ghpvc/?username=ibadsalafi\&label=PROFILE%20VIEWS\&color=00E5FF\&style=for-the-badge)" alt="Profile Views"/>
 
-</div>
+\</div>
 
 ---
 
@@ -37,27 +37,27 @@ I enjoy exploring new technologies, developing full-stack applications, and expe
 
 **Programming Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" alt="Programming Languages"/>
+\</p>
 
 **Frontend Development**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,firebase" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,tailwind,firebase](https://skillicons.dev/icons?i=react,tailwind,firebase)" alt="Frontend Technologies"/>
+\</p>
 
 **Backend & Databases**
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis)" alt="Backend and Databases"/>
+\</p>
 
 **AI / ML & Development Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,docker,git,github,postman,vscode" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,docker,git,github,postman,vscode](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,docker,git,github,postman,vscode)" alt="AI ML and Development Tools"/>
+\</p>
 
 **Currently exploring:** RAG, Pinecone, Generative AI and AI-powered applications.
 
@@ -65,11 +65,11 @@ I enjoy exploring new technologies, developing full-stack applications, and expe
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<h3>🔢 DigitSense</h3>
+\<h3>🔢 DigitSense\</h3>
 
 **Handwritten Digit Recognition System**
 
@@ -82,12 +82,12 @@ A CNN-based application for recognizing handwritten digits and multi-digit numbe
 
 **Technologies:** Python, TensorFlow, CNN, OpenCV, Streamlit.
 
-<a href="https://github.com/Ibafiyo/Handwritten-Digit-Recognition">🔗 View Project</a>
+\<a href="[https://github.com/Ibafiyo/Handwritten-Digit-Recognition](https://github.com/Ibafiyo/Handwritten-Digit-Recognition)">🔗 View Project\</a>
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-<h3>🧠 CognifyAI</h3>
+\<h3>🧠 CognifyAI\</h3>
 
 **Intelligent Multi-Document Research Platform**
 
@@ -100,14 +100,14 @@ An AI-powered research platform built using Retrieval-Augmented Generation.
 
 **Technologies:** React, FastAPI, Gemini, Pinecone, PostgreSQL, Redis, Docker.
 
-<a href="https://github.com/ibadsalafi/YOUR_COGNIFYAI_REPOSITORY">🔗 View Project</a>
+\<a href="[https://github.com/ibadsalafi?tab=repositories](https://github.com/ibadsalafi?tab=repositories)">🔗 Explore Repositories\</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-<h3>🎙️ LearnifAI</h3>
+\<h3>🎙️ LearnifAI\</h3>
 
 **Voice-First AI Chrome Extension**
 
@@ -119,20 +119,20 @@ An AI-powered Chrome extension designed to make learning easier through voice-ba
 
 **Technologies:** React, Firebase, Tailwind CSS, AI.
 
-<a href="https://github.com/ibadsalafi/YOUR_LEARNIFAI_REPOSITORY">🔗 View Project</a>
+\<a href="[https://github.com/ibadsalafi?tab=repositories](https://github.com/ibadsalafi?tab=repositories)">🔗 Explore Repositories\</a>
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-<h3>💻 Explore More</h3>
+\<h3>💻 Explore More\</h3>
 
 I enjoy experimenting with new technologies and building applications across web development, AI and software engineering.
 
-<a href="https://github.com/ibadsalafi?tab=repositories">🔗 Explore All Repositories</a>
+\<a href="[https://github.com/ibadsalafi?tab=repositories](https://github.com/ibadsalafi?tab=repositories)">🔗 Explore All Repositories\</a>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -140,17 +140,34 @@ I enjoy experimenting with new technologies and building applications across web
 
 \<div align="center">
 
-\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED](https://github-readme-stats.vercel.app/api?username=ibadsalafi\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&icon_color=7C3AED)" alt="GitHub Statistics"/> \</a> \<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF](https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF)" alt="Top Languages"/> \</a>
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED](https://github-readme-stats.vercel.app/api?username=ibadsalafi\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&icon_color=7C3AED)" alt="GitHub Statistics"/>
+\</a>
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF](https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF)" alt="Top Languages"/>
+\</a>
 
 \</div>
 
-## ⭐ GitHub Achievements
+### ⭐ GitHub Achievements
 
 \<div align="center">
 
-\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img src="[https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED](https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge\&logo=github\&label=FOLLOWERS\&color=7C3AED)" alt="GitHub Followers"/> \</a> \<a href="[https://github.com/Ibafiyo/Handwritten-Digit-Recognition](https://github.com/Ibafiyo/Handwritten-Digit-Recognition)">   \<img src="[https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge&logo=github&label=DIGITSENSE%20STARS&color=00E5FF](https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge\&logo=github\&label=DIGITSENSE%20STARS\&color=00E5FF)" alt="DigitSense Stars"/> \</a> \<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img src="[https://komarev.com/ghpvc/?username=ibadsalafi&style=for-the-badge&label=PROFILE%20VIEWS&color=00E5FF](https://komarev.com/ghpvc/?username=ibadsalafi\&style=for-the-badge\&label=PROFILE%20VIEWS\&color=00E5FF)" alt="Profile Views"/> \</a>
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">
+\<img src="[https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED](https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge\&logo=github\&label=FOLLOWERS\&color=7C3AED)" alt="GitHub Followers"/>
+\</a>
+
+\<a href="[https://github.com/Ibafiyo/Handwritten-Digit-Recognition](https://github.com/Ibafiyo/Handwritten-Digit-Recognition)">
+\<img src="[https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge&logo=github&label=DIGITSENSE%20STARS&color=00E5FF](https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge\&logo=github\&label=DIGITSENSE%20STARS\&color=00E5FF)" alt="DigitSense Stars"/>
+\</a>
+
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">
+\<img src="[https://img.shields.io/github/created-at/ibadsalafi/Handwritten-Digit-Recognition?style=for-the-badge&label=PROJECT%20CREATED](https://img.shields.io/github/created-at/ibadsalafi/Handwritten-Digit-Recognition?style=for-the-badge\&label=PROJECT%20CREATED)" alt="Project Created"/>
+\</a>
 
 \</div>
+
+---
 
 ## 🔥 Contribution Streak
 
@@ -160,6 +177,8 @@ I enjoy experimenting with new technologies and building applications across web
 
 \</div>
 
+---
+
 ## 📈 Contribution Activity
 
 \<div align="center">
@@ -167,6 +186,8 @@ I enjoy experimenting with new technologies and building applications across web
 \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi&theme=react-dark&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi\&theme=react-dark\&bg_color=0D1117\&color=00E5FF\&line=7C3AED\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub Activity Graph"/>
 
 \</div>
+
+---
 
 ## 🟩 Contribution Calendar
 
@@ -176,6 +197,8 @@ I enjoy experimenting with new technologies and building applications across web
 
 \</div>
 
+---
+
 ## 🏆 GitHub Profile Trophies
 
 \<div align="center">
@@ -184,34 +207,19 @@ I enjoy experimenting with new technologies and building applications across web
 
 \</div>
 
-
 ---
 
 ## 🤝 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://linkedin.com/in/mohd-ibad">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:mohdibad795@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/mohd_ibad">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="https://hackerrank.com/mohdibad795">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-<a href="https://instagram.com/_._ibad_._">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+\<a href="[https://linkedin.com/in/mohd-ibad](https://linkedin.com/in/mohd-ibad)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:mohdibad795\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/> \</a> \<a href="[https://leetcode.com/mohd_ibad](https://leetcode.com/mohd_ibad)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a> \<a href="[https://hackerrank.com/mohdibad795](https://hackerrank.com/mohdibad795)"> \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank"/> \</a> \<a href="[https://instagram.com/\_.\_ibad\_.\_](https://instagram.com/_._ibad_._)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/> \</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### ✨ Building today what I imagined yesterday.
 
@@ -219,4 +227,4 @@ I enjoy experimenting with new technologies and building applications across web
 
 سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
 
-</div>
+\</div>
