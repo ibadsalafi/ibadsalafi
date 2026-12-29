@@ -138,65 +138,52 @@ I enjoy experimenting with new technologies and building applications across web
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED"/>
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED](https://github-readme-stats.vercel.app/api?username=ibadsalafi\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&icon_color=7C3AED)" alt="GitHub Statistics"/> \</a> \<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF](https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF)" alt="Top Languages"/> \</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"/>
+\</div>
 
-</div>
+## ⭐ GitHub Achievements
 
-### ⭐ GitHub Achievements
+\<div align="center">
 
-<div align="center">
+\<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img src="[https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED](https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge\&logo=github\&label=FOLLOWERS\&color=7C3AED)" alt="GitHub Followers"/> \</a> \<a href="[https://github.com/Ibafiyo/Handwritten-Digit-Recognition](https://github.com/Ibafiyo/Handwritten-Digit-Recognition)">   \<img src="[https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge&logo=github&label=DIGITSENSE%20STARS&color=00E5FF](https://img.shields.io/github/stars/Ibafiyo/Handwritten-Digit-Recognition?style=for-the-badge\&logo=github\&label=DIGITSENSE%20STARS\&color=00E5FF)" alt="DigitSense Stars"/> \</a> \<a href="[https://github.com/ibadsalafi](https://github.com/ibadsalafi)">   \<img src="[https://komarev.com/ghpvc/?username=ibadsalafi&style=for-the-badge&label=PROFILE%20VIEWS&color=00E5FF](https://komarev.com/ghpvc/?username=ibadsalafi\&style=for-the-badge\&label=PROFILE%20VIEWS\&color=00E5FF)" alt="Profile Views"/> \</a>
 
-<img src="https://img.shields.io/github/stars/ibadsalafi?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=00E5FF"/>
-
-<img src="https://img.shields.io/github/followers/ibadsalafi?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED"/>
-
-<img src="https://img.shields.io/github/repos/ibadsalafi?style=for-the-badge&logo=github&label=PUBLIC%20REPOS&color=00E5FF"/>
-
-</div>
-
----
+\</div>
 
 ## 🔥 Contribution Streak
 
-<div align="center">
+\<div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ibadsalafi&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=ibadsalafi&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=ibadsalafi\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00E5FF\&fire=7C3AED\&currStreakLabel=00E5FF)" alt="GitHub Contribution Streak"/>
 
-</div>
-
----
+\</div>
 
 ## 📈 Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi&theme=react-dark&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true"/>
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi&theme=react-dark&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi\&theme=react-dark\&bg_color=0D1117\&color=00E5FF\&line=7C3AED\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub Activity Graph"/>
 
-</div>
-
----
+\</div>
 
 ## 🟩 Contribution Calendar
 
-<div align="center">
+\<div align="center">
 
-<img src="https://ghchart.rshah.org/00E5FF/ibadsalafi" width="100%" alt="Contribution Calendar"/>
+\<img src="[https://ghchart.rshah.org/00E5FF/ibadsalafi](https://ghchart.rshah.org/00E5FF/ibadsalafi)" width="100%" alt="GitHub Contribution Calendar"/>
 
-</div>
-
----
+\</div>
 
 ## 🏆 GitHub Profile Trophies
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ibadsalafi&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=ibadsalafi&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=ibadsalafi\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)" width="100%" alt="GitHub Profile Trophies"/>
 
-</div>
+\</div>
+
 
 ---
 
