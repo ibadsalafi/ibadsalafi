@@ -122,10 +122,14 @@ I enjoy exploring new technologies, developing full-stack applications, and expe
 <div align="center">
 
 <a href="https://github.com/ibadsalafi">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED" alt="GitHub Statistics"/>
+  <img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=ibadsalafi&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED"
+alt="GitHub Statistics"/>
 </a>
 <a href="https://github.com/ibadsalafi">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" alt="Top Languages"/>
+ <img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=ibadsalafi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"
+alt="Top Languages"/>
 </a>
 
 </div>
@@ -162,8 +166,10 @@ I enjoy exploring new technologies, developing full-stack applications, and expe
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi&theme=react-dark&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-
+<img
+width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=ibadsalafi&theme=react-dark&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&height=450&radius=16&custom_title=My%20Contribution%20Activity"
+alt="GitHub Activity Graph"/>
 </div>
 
 ---
@@ -182,7 +188,10 @@ I enjoy exploring new technologies, developing full-stack applications, and expe
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ibadsalafi&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub Profile Trophies"/>
+<img
+src="https://gitshine.com/trophy?username=ibadsalafi&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"
+width="100%"
+alt="GitHub Profile Trophies"/>
 
 </div>
 
